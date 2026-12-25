@@ -1,0 +1,12 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091" },
+  "id": "yourname.dynamic",
+  "name": "Dynamic",
+  "version": "v1.0.0",
+  "developer": "yourname",
+  "description": "Input buffer for practising hard timings. Buffered runs are not saved.",
+  "settings": {
+    "open-menu": { "type": "keybind", "name": "Open Dynamic Menu", "default": "B" }
+  }
+}
